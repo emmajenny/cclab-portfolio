@@ -1,0 +1,298 @@
+/* ==========================================================
+   Youhyun Oh — CC Lab Portfolio
+   Styles follow my main site (youhyunoh.com):
+   Inter for text, an italic serif for accents, mono for labels,
+   and a vertical "youhyun o." wordmark on the left.
+   ========================================================== */
+
+:root {
+  --ink: #111111;
+  --muted: #8a8a8a;
+  --line: #e6e6e6;
+  --paper: #ffffff;
+  --soft: #f4f3f1;
+  --accent: #7a5cff;          /* the lavender from Yougabell */
+  --sans: "Inter", system-ui, -apple-system, sans-serif;
+  --serif: "Newsreader", Georgia, serif;
+  --mono: "DM Mono", ui-monospace, monospace;
+  --gutter: 38px;
+  --rail: 120px;              /* width of the left wordmark column */
+}
+
+* { box-sizing: border-box; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--sans);
+  font-size: 15px;
+  line-height: 1.35;
+  letter-spacing: -0.01em;
+  -webkit-font-smoothing: antialiased;
+}
+
+img { display: block; max-width: 100%; }
+
+a { color: inherit; text-decoration: none; }
+
+em, .serif { font-family: var(--serif); font-style: italic; font-weight: 400; letter-spacing: 0; }
+
+.label {
+  font-family: var(--mono);
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--ink);
+  margin: 0 0 10px;
+}
+
+.num { font-variant-numeric: tabular-nums; }
+
+/* ---------- header ---------- */
+
+.site-header {
+  position: fixed;
+  inset: 0 0 auto 0;
+  z-index: 10;
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  padding: 30px var(--gutter) 16px;
+  background: linear-gradient(var(--paper) 70%, rgba(255,255,255,0));
+  font-size: 16px;
+}
+
+.brand { display: flex; gap: 16px; align-items: baseline; }
+.brand b { font-weight: 500; }
+
+.nav { display: flex; gap: 38px; }
+.nav a { position: relative; }
+.nav a[aria-current="page"] { font-family: var(--serif); font-style: italic; }
+
+/* underline that grows on hover */
+.nav a::after {
+  content: "";
+  position: absolute;
+  left: 0; right: 0; bottom: -2px;
+  height: 1px;
+  background: var(--ink);
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform .25s ease;
+}
+.nav a:hover::after { transform: scaleX(1); }
+
+/* ---------- left rail: vertical wordmark + intro ---------- */
+
+.rail {
+  position: fixed;
+  left: var(--gutter);
+  top: 110px;
+  bottom: 36px;
+  width: 170px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  pointer-events: none;
+}
+
+.wordmark {
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 104px;
+  line-height: 1;
+  letter-spacing: -0.05em;
+  writing-mode: vertical-rl;
+  transform: rotate(180deg);
+  margin: 0;
+  white-space: nowrap;
+  animation: rise .9s cubic-bezier(.2,.7,.2,1) both;
+}
+
+.intro { font-size: 15px; line-height: 1.3; margin: 0; pointer-events: auto; }
+
+/* ---------- footer links ---------- */
+
+.site-footer {
+  position: fixed;
+  right: var(--gutter);
+  bottom: 30px;
+  z-index: 10;
+  display: flex;
+  gap: 6px;
+}
+.site-footer a { text-decoration: underline; text-underline-offset: 3px; }
+
+/* ---------- main grid ---------- */
+
+main {
+  padding: 110px var(--gutter) 120px calc(var(--gutter) + 210px);
+}
+
+.split {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 260px;
+  gap: 40px;
+  align-items: start;
+}
+
+/* ---------- home: project cards + index ---------- */
+
+.cards { display: flex; flex-direction: column; gap: 46px; max-width: 560px; }
+
+.card .label { font-family: var(--sans); text-transform: none; font-size: 13px; font-weight: 600; }
+
+.card .thumb {
+  position: relative;
+  aspect-ratio: 3 / 2;
+  border-radius: 14px;
+  overflow: hidden;
+  background: var(--soft);
+}
+.card .thumb img,
+.card .thumb canvas { width: 100%; height: 100%; object-fit: cover; transition: transform .6s ease; }
+.card:hover .thumb img,
+.card:hover .thumb canvas { transform: scale(1.03); }
+
+.card .thumb .tag {
+  position: absolute;
+  left: 14px; bottom: 12px;
+  padding: 4px 10px;
+  border-radius: 99px;
+  background: rgba(255,255,255,.9);
+  font-size: 12px;
+}
+
+.index {
+  position: sticky;
+  top: 150px;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.index a {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  column-gap: 12px;
+  color: var(--ink);
+  transition: opacity .2s;
+}
+.index a span:nth-child(2) { grid-column: 1; color: var(--muted); }
+.index a span:nth-child(3) { grid-column: 2; grid-row: 1; }
+.index:hover a { opacity: .35; }
+.index:hover a:hover { opacity: 1; }
+.index a:hover span:first-child { font-weight: 600; }
+
+/* ---------- project page ---------- */
+
+.project { max-width: 880px; }
+
+.project h1 {
+  font-size: 44px;
+  font-weight: 400;
+  letter-spacing: -0.03em;
+  margin: 0 0 6px;
+}
+
+.meta { color: var(--muted); margin: 0 0 30px; }
+
+.sketch-frame {
+  width: 100%;
+  background: var(--soft);
+  border-radius: 14px;
+  padding: 24px;
+  display: flex;
+  justify-content: center;
+  overflow: hidden;
+}
+
+#sketch { max-width: 100%; }
+#sketch canvas {
+  display: block;
+  max-width: 100% !important;
+  height: auto !important;
+  border-radius: 6px;
+  box-shadow: 0 10px 30px rgba(0,0,0,.08);
+}
+
+.how {
+  font-family: var(--mono);
+  font-size: 12px;
+  color: var(--muted);
+  margin: 12px 0 0;
+}
+
+.project .about-text { margin-top: 36px; max-width: 620px; font-size: 16px; line-height: 1.45; }
+
+.pager {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 60px;
+  padding-top: 18px;
+  border-top: 1px solid var(--line);
+}
+.pager a:hover { font-family: var(--serif); font-style: italic; }
+
+/* ---------- about ---------- */
+
+.photos { display: flex; flex-direction: column; gap: 40px; max-width: 520px; }
+.photos figure { margin: 0; }
+.photos img { width: 100%; aspect-ratio: 3 / 2; object-fit: cover; border-radius: 4px; }
+.photos figcaption { margin-top: 8px; }
+
+.facts section { margin-bottom: 44px; }
+.facts p { margin: 0 0 12px; }
+.facts b { font-weight: 600; }
+.facts a { text-decoration: underline; text-underline-offset: 3px; }
+
+/* ---------- other page ---------- */
+
+.reflection { max-width: 620px; font-size: 16px; line-height: 1.5; }
+.reflection h2 { font-size: 15px; font-weight: 600; margin: 34px 0 8px; }
+.reflection p { margin: 0 0 14px; }
+
+.elsewhere { display: grid; grid-template-columns: repeat(2, 1fr); gap: 26px; margin-top: 22px; }
+.elsewhere a { display: block; }
+.elsewhere img { aspect-ratio: 4 / 3; object-fit: cover; border-radius: 10px; margin-bottom: 8px; transition: opacity .3s; }
+.elsewhere a:hover img { opacity: .8; }
+.elsewhere span { color: var(--muted); }
+
+.more { display: inline-block; margin-top: 26px; text-decoration: underline; text-underline-offset: 3px; }
+
+/* ---------- motion ---------- */
+
+@keyframes rise {
+  from { opacity: 0; transform: rotate(180deg) translateY(-30px); }
+  to   { opacity: 1; transform: rotate(180deg) translateY(0); }
+}
+
+.fade { animation: fade .7s ease both; }
+.fade:nth-child(2) { animation-delay: .08s; }
+.fade:nth-child(3) { animation-delay: .16s; }
+.fade:nth-child(4) { animation-delay: .24s; }
+@keyframes fade { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: none; } }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+}
+
+/* ---------- smaller screens ---------- */
+
+@media (max-width: 900px) {
+  :root { --gutter: 16px; }
+  .site-header { flex-direction: column; gap: 10px; padding-top: 20px; }
+  .brand span { display: none; }
+  .nav { gap: 22px; }
+  .rail { position: static; width: auto; padding: 100px var(--gutter) 0; flex-direction: row; align-items: flex-end; gap: 18px; }
+  .wordmark { font-size: 64px; }
+  main { padding: 30px var(--gutter) 90px; }
+  .split { grid-template-columns: 1fr; }
+  .index { position: static; order: -1; }
+  .site-footer { position: static; justify-content: center; padding-bottom: 30px; }
+  .elsewhere { grid-template-columns: 1fr; }
+  .project h1 { font-size: 34px; }
+  .sketch-frame { padding: 10px; }
+}
