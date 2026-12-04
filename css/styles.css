@@ -266,7 +266,10 @@ main {
   background: #fff;
   box-shadow: 0 10px 30px rgba(0,0,0,.08);
 }
-.resume .pdf { display: inline-block; margin-top: 14px; text-decoration: underline; text-underline-offset: 3px; }
+.resume h1 { font-size: 44px; font-weight: 400; letter-spacing: -0.03em; margin: 0 0 6px; }
+.resume .meta { margin-bottom: 10px; }
+.resume .meta a, .resume .pdf { text-decoration: underline; text-underline-offset: 3px; }
+.resume .pdf { display: inline-block; margin-bottom: 22px; }
 
 /* ---------- other page ---------- */
 
