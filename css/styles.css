@@ -9,7 +9,7 @@
   --ink: #3d2227;             /* wine brown */
   --muted: #7d5a60;
   --line: rgba(61, 34, 39, 0.22);
-  --paper: #ecc9cf;           /* dusty pink */
+  --paper: #f7e4e7;           /* light pink */
   --soft: #3d2227;            /* dark boxes behind sketches and thumbnails */
   --on-soft: #f6e3e6;         /* text on the dark boxes */
   --accent: #3d2227;
@@ -69,7 +69,7 @@ em, .serif { font-family: var(--serif); font-style: italic; font-weight: 400; le
   justify-content: space-between;
   align-items: baseline;
   padding: 30px var(--gutter) 16px;
-  background: linear-gradient(var(--paper) 70%, rgba(236, 201, 207, 0));
+  background: linear-gradient(var(--paper) 70%, rgba(247, 228, 231, 0));
   font-size: 16px;
 }
 
