@@ -1,14 +1,16 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+<title>Projects — Youhyun Oh</title>
+<meta name="description" content="CC Lab portfolio of Youhyun Oh, Parsons MFA Design &amp; Technology.">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Locating Space, Locating Place — Youhyun Oh</title>
-<meta name="description" content="CC Lab portfolio of Youhyun Oh, Parsons MFA Design &amp; Technology.">
+<link rel="icon" type="image/png" href="../assets/favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Mono&family=Inter:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;1,6..72,400&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../css/style.css">
+<!-- import css -->
+<link rel="stylesheet" href="../css/styles.css">
 </head>
 <body>
 <header class="site-header">
@@ -19,26 +21,24 @@
     <a href="../resume.html">Resume</a>
   </nav>
 </header>
-<aside class="rail" aria-hidden="false">
+<aside class="rail">
   <p class="wordmark">youhyun o.</p>
   <p class="intro">I’m a <em>product designer</em> based in New York, <em>fast prototyper</em> using code and AI, and <em>entrepreneur</em> building across mobile, web, and physical interfaces.</p>
 </aside>
 <main class="page">
-<article class="project">
-  <p class="label num">{01} · Assignment 1</p>
-  <h1>Locating Space, Locating Place</h1>
-  <p class="meta">Generative drawing · p5.js · 2026</p>
-  <div class="sketch-frame"><div id="sketch"></div></div>
-  
-  <div class="about-text"><p>[DESCRIPTION — 1–2 sentences about this sketch.]</p></div>
-  <nav class="pager"><a href="../index.html">← All work</a><a href="a2.html">Assignment 2 →</a></nav>
-</article>
+<div class="split">
+  <div class="cards" id="project-cards"></div>
+  <nav class="index" id="project-list" aria-label="Projects">
+    <p class="label">Creative Coding Lab · Fall 2026</p>
+  </nav>
+</div>
 </main>
 <footer class="site-footer">
   <a href="https://www.linkedin.com/in/youhyun-oh" target="_blank" rel="noopener">LinkedIn</a> / <a href="mailto:youhyunohh@gmail.com">Email</a> / <a href="https://drive.google.com/file/d/13f_ArT42m1-6bKPTsskH99hmDDnjYXSo/view?usp=sharing" target="_blank" rel="noopener">Resume</a>
 </footer>
-<script src="https://cdn.jsdelivr.net/npm/p5@1.11.1/lib/p5.min.js"></script>
-<script src="../js/mount.js"></script>
-<script src="a1-locating-space/sketch.js"></script>
+<script type="module">
+  import { showProjects } from "./../js/projects.js";
+  showProjects("../");
+</script>
 </body>
 </html>

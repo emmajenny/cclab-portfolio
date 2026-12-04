@@ -1,0 +1,52 @@
+[
+    {
+        "title": "Locating Space, Locating Place",
+        "assignment": "Assignment 1",
+        "kind": "Generative drawing",
+        "description": "[DESCRIPTION — 1–2 sentences about this sketch.]",
+        "url": "projects/a1-locating-space/"
+    },
+    {
+        "title": "Assignment 2",
+        "assignment": "Assignment 2",
+        "kind": "p5.js sketch",
+        "description": "[DESCRIPTION — 1–2 sentences about this sketch.]",
+        "url": "projects/a2/"
+    },
+    {
+        "title": "Assignment 3",
+        "assignment": "Assignment 3",
+        "kind": "p5.js sketch",
+        "description": "[DESCRIPTION — 1–2 sentences about this sketch.]",
+        "url": "projects/a3/"
+    },
+    {
+        "title": "Assignment 4",
+        "assignment": "Assignment 4",
+        "kind": "p5.js sketch",
+        "description": "[DESCRIPTION — 1–2 sentences about this sketch.]",
+        "url": "projects/a4/"
+    },
+    {
+        "title": "Assignment 5",
+        "assignment": "Assignment 5",
+        "kind": "p5.js sketch",
+        "description": "[DESCRIPTION — 1–2 sentences about this sketch.]",
+        "url": "projects/a5/"
+    },
+    {
+        "title": "Data Portrait: The Dogs of New York",
+        "assignment": "Assignment 6",
+        "kind": "Data visualization",
+        "description": "Since moving to New York I guess the breed of every dog I pass, because I miss my dog Mickey. Using 8,000 recent NYC dog licenses, this map shows which breed is most common in each neighborhood.",
+        "url": "projects/a6-data-portrait/"
+    },
+    {
+        "title": "How Are You, Really?",
+        "assignment": "Assignment 7",
+        "kind": "Playable narrative",
+        "description": "A pixel-art game about the small gaps between languages and cultures I feel as a Korean international student in New York. My thoughts are long and full in Korean, but only one short English sentence comes out.",
+        "url": "projects/a7-how-are-you-really/",
+        "bannerImg": "https://framerusercontent.com/images/RXJRQvhIDWvF9i7t621knSEh78.gif"
+    }
+]

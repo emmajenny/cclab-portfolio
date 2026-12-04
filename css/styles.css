@@ -316,3 +316,13 @@ main {
   .project h1 { font-size: 34px; }
   .sketch-frame { padding: 10px; }
 }
+
+/* number block for projects that don't have a banner image yet */
+.placeholder {
+  width: 100%;
+  height: 100%;
+  display: grid;
+  place-items: center;
+  font: 400 64px/1 Arial, sans-serif;
+  letter-spacing: -0.05em;
+}
