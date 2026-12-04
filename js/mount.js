@@ -6,8 +6,12 @@
   if (!holder) return;
 
   const move = () => {
-    const canvas = document.getElementById("defaultCanvas0");
-    if (canvas && !holder.contains(canvas)) holder.appendChild(canvas);
+    // the main canvas: p5 gives it an id like "defaultCanvas0";
+    // hidden canvases (createGraphics) stay where they are
+    document.querySelectorAll('canvas[id^="defaultCanvas"]').forEach((canvas) => {
+      if (canvas.style.display === "none" || holder.contains(canvas)) return;
+      holder.appendChild(canvas);
+    });
   };
 
   new MutationObserver(move).observe(document.body, { childList: true, subtree: true });

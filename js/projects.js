@@ -5,9 +5,10 @@
 const pad = (i) => "{" + String(i + 1).padStart(2, "0") + "}";
 
 // projects without a banner image get a soft colored block with their number
-function thumb(project, i) {
+function thumb(project, i, base) {
   if (project.bannerImg) {
-    return `<img src="${project.bannerImg}" alt="${project.title}" loading="lazy">`;
+    const src = /^https?:/.test(project.bannerImg) ? project.bannerImg : base + project.bannerImg;
+    return `<img src="${src}" alt="${project.title}" loading="lazy">`;
   }
   const hue = (i * 47 + 250) % 360;
   return `<div class="placeholder" style="background:hsl(${hue} 60% 94%)">${pad(i)}</div>`;
@@ -19,7 +20,7 @@ export async function showProjects(base) {
   document.getElementById("project-cards").innerHTML = projects
     .map((project, i) => `<a class="card fade" href="${base + project.url}">
         <p class="label num">${pad(i)}</p>
-        <div class="thumb">${thumb(project, i)}<span class="tag">${project.assignment}</span></div>
+        <div class="thumb">${thumb(project, i, base)}<span class="tag">${project.assignment}</span></div>
       </a>`)
     .join("");
 
