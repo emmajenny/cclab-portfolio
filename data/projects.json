@@ -35,7 +35,7 @@
         "title": "Stitched in Motion",
         "assignment": "Assignment 5",
         "kind": "Optical Illusion",
-        "description": "Based on my cross-stitch work, pink for Seoul and blue for New York. A field of random stitches hides the word “서울” that you can only see while it moves; if it stops or you take a screenshot, it turns back into noise. It hides a message from machines, but not from people.",
+        "description": "Based on my cross-stitch work (pink for Seoul, blue for New York), a field of random stitches hides the word “서울” that you can only see while it moves. If it stops or you take a screenshot, it turns back into noise, so the message hides from machines but not from people.",
         "url": "projects/a5-optical-illusion/",
         "bannerImg": "assets/thumbs/a5-optical-illusion.jpg"
     },
