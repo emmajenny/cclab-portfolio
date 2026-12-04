@@ -6,14 +6,16 @@
    ========================================================== */
 
 :root {
-  --ink: #111111;
-  --muted: #8a8a8a;
-  --line: #e6e6e6;
-  --paper: #ffffff;
-  --soft: #f4f3f1;
-  --accent: #7a5cff;          /* the lavender from Yougabell */
+  --ink: #3d2227;             /* wine brown */
+  --muted: #7d5a60;
+  --line: rgba(61, 34, 39, 0.22);
+  --paper: #ecc9cf;           /* dusty pink */
+  --soft: #3d2227;            /* dark boxes behind sketches and thumbnails */
+  --on-soft: #f6e3e6;         /* text on the dark boxes */
+  --accent: #3d2227;
   --sans: "Inter", system-ui, -apple-system, sans-serif;
   --serif: "Newsreader", Georgia, serif;
+  --display: "Emilys Candy", "Newsreader", Georgia, serif;
   --mono: "DM Mono", ui-monospace, monospace;
   --gutter: 38px;
   --rail: 120px;              /* width of the left wordmark column */
@@ -25,7 +27,9 @@ html { scroll-behavior: smooth; }
 
 body {
   margin: 0;
-  background: var(--paper);
+  background-color: var(--paper);
+  /* soft paper grain, drawn with an SVG noise filter */
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .24 0 0 0 0 .13 0 0 0 0 .15 0 0 0 .09 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
   color: var(--ink);
   font-family: var(--sans);
   font-size: 15px;
@@ -49,6 +53,10 @@ em, .serif { font-family: var(--serif); font-style: italic; font-weight: 400; le
   margin: 0 0 10px;
 }
 
+.label::before { content: "[ "; }
+.label::after { content: " ]"; }
+.card .label::before, .card .label::after { content: none; }
+
 .num { font-variant-numeric: tabular-nums; }
 
 /* ---------- header ---------- */
@@ -61,7 +69,7 @@ em, .serif { font-family: var(--serif); font-style: italic; font-weight: 400; le
   justify-content: space-between;
   align-items: baseline;
   padding: 30px var(--gutter) 16px;
-  background: linear-gradient(var(--paper) 70%, rgba(255,255,255,0));
+  background: linear-gradient(var(--paper) 70%, rgba(236, 201, 207, 0));
   font-size: 16px;
 }
 
@@ -70,7 +78,7 @@ em, .serif { font-family: var(--serif); font-style: italic; font-weight: 400; le
 
 .nav { display: flex; gap: 38px; }
 .nav a { position: relative; }
-.nav a[aria-current="page"] { font-family: var(--serif); font-style: italic; }
+.nav a[aria-current="page"] { font-family: var(--display); font-size: 19px; }
 
 /* underline that grows on hover */
 .nav a::after {
@@ -100,10 +108,10 @@ em, .serif { font-family: var(--serif); font-style: italic; font-weight: 400; le
 }
 
 .wordmark {
-  font-family: Arial, Helvetica, sans-serif;
-  font-size: 104px;
+  font-family: var(--display);
+  font-size: 100px;
   line-height: 1;
-  letter-spacing: -0.05em;
+  letter-spacing: -0.02em;
   writing-mode: vertical-rl;
   transform: rotate(180deg);
   margin: 0;
@@ -161,8 +169,10 @@ main {
   left: 14px; bottom: 12px;
   padding: 4px 10px;
   border-radius: 99px;
-  background: rgba(255,255,255,.9);
-  font-size: 12px;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--mono);
+  font-size: 11px;
 }
 
 .index {
@@ -191,7 +201,8 @@ main {
 .project { max-width: 880px; }
 
 .project h1 {
-  font-size: 44px;
+  font-family: var(--display);
+  font-size: 50px;
   font-weight: 400;
   letter-spacing: -0.03em;
   margin: 0 0 6px;
@@ -215,7 +226,7 @@ main {
   max-width: 100% !important;
   height: auto !important;
   border-radius: 6px;
-  box-shadow: 0 10px 30px rgba(0,0,0,.08);
+  box-shadow: 0 10px 30px rgba(0,0,0,.25);
 }
 
 .how {
@@ -234,7 +245,7 @@ main {
   padding-top: 18px;
   border-top: 1px solid var(--line);
 }
-.pager a:hover { font-family: var(--serif); font-style: italic; }
+.pager a:hover { font-family: var(--display); }
 
 /* ---------- about ---------- */
 
@@ -266,7 +277,7 @@ main {
   background: #fff;
   box-shadow: 0 10px 30px rgba(0,0,0,.08);
 }
-.resume h1 { font-size: 44px; font-weight: 400; letter-spacing: -0.03em; margin: 0 0 6px; }
+.resume h1 { font-family: var(--display); font-size: 50px; font-weight: 400; letter-spacing: -0.03em; margin: 0 0 6px; }
 .resume .meta { margin-bottom: 10px; }
 .resume .meta a, .resume .pdf { text-decoration: underline; text-underline-offset: 3px; }
 .resume .pdf { display: inline-block; margin-bottom: 22px; }
@@ -326,6 +337,7 @@ main {
   height: 100%;
   display: grid;
   place-items: center;
-  font: 400 64px/1 Arial, sans-serif;
-  letter-spacing: -0.05em;
+  background: var(--soft) !important;
+  color: var(--on-soft);
+  font: 400 72px/1 var(--display);
 }
