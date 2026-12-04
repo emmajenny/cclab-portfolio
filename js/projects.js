@@ -15,7 +15,7 @@ function thumb(project, i, base) {
 }
 
 export async function showProjects(base) {
-  const projects = await (await fetch(base + "data/projects.json")).json();
+  const projects = await (await fetch(base + "data/projects.json", { cache: "no-store" })).json();
 
   document.getElementById("project-cards").innerHTML = projects
     .map((project, i) => `<a class="card fade" href="${base + project.url}">
