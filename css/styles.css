@@ -42,7 +42,7 @@ img { display: block; max-width: 100%; }
 
 a { color: inherit; text-decoration: none; }
 
-em, .serif { font-family: var(--display); font-style: italic; font-weight: 400; letter-spacing: 0; }
+em, .serif { font-family: var(--display); font-style: italic; font-weight: 700; letter-spacing: 0; }
 
 .label {
   font-family: var(--mono);
@@ -78,7 +78,7 @@ em, .serif { font-family: var(--display); font-style: italic; font-weight: 400; 
 
 .nav { display: flex; gap: 38px; }
 .nav a { position: relative; }
-.nav a[aria-current="page"] { font-family: var(--display); font-style: italic; }
+.nav a[aria-current="page"] { font-family: var(--display); font-weight: 700; }
 
 /* underline that grows on hover */
 .nav a::after {
@@ -206,8 +206,6 @@ main {
   font-weight: 700;
   letter-spacing: -0.03em;
   font-size: 46px;
-  font-weight: 400;
-  letter-spacing: -0.03em;
   margin: 0 0 6px;
 }
 
@@ -248,7 +246,7 @@ main {
   padding-top: 18px;
   border-top: 1px solid var(--line);
 }
-.pager a:hover { font-family: var(--display); font-style: italic; }
+.pager a:hover { font-family: var(--display); font-weight: 700; }
 
 /* ---------- about ---------- */
 
