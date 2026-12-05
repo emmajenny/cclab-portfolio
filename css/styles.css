@@ -6,13 +6,13 @@
    ========================================================== */
 
 :root {
-  --ink: #3d2227;             /* wine brown */
-  --muted: #7d5a60;
-  --line: rgba(61, 34, 39, 0.22);
-  --paper: #f7e4e7;           /* light pink */
-  --soft: #3d2227;            /* dark boxes behind sketches and thumbnails */
-  --on-soft: #f6e3e6;         /* text on the dark boxes */
-  --accent: #3d2227;
+  --ink: #8fdcf0;             /* glowing sky-mint text */
+  --muted: #5f9fb0;
+  --line: rgba(143, 220, 240, 0.22);
+  --paper: #141213;           /* near-black background */
+  --soft: #221f21;            /* slightly lighter boxes behind sketches and thumbnails */
+  --on-soft: #8fdcf0;
+  --accent: #8fdcf0;
   --sans: "Inter", system-ui, -apple-system, sans-serif;
   --serif: "Newsreader", Georgia, serif;
   --display: "punto", "Inter", system-ui, sans-serif;   /* Punto from Adobe Fonts */
@@ -29,7 +29,7 @@ body {
   margin: 0;
   background-color: var(--paper);
   /* soft paper grain, drawn with an SVG noise filter */
-  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .24 0 0 0 0 .13 0 0 0 0 .15 0 0 0 .045 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .9 0 0 0 0 .95 0 0 0 0 1 0 0 0 .06 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
   color: var(--ink);
   font-family: var(--sans);
   font-size: 15px;
@@ -69,7 +69,7 @@ em, .serif { font-family: var(--display); font-style: italic; font-weight: 700; 
   justify-content: space-between;
   align-items: baseline;
   padding: 30px var(--gutter) 16px;
-  background: linear-gradient(var(--paper) 70%, rgba(247, 228, 231, 0));
+  background: linear-gradient(var(--paper) 70%, rgba(20, 18, 19, 0));
   font-size: 16px;
 }
 
@@ -108,6 +108,7 @@ em, .serif { font-family: var(--display); font-style: italic; font-weight: 700; 
 }
 
 .wordmark {
+  text-shadow: 0 0 14px rgba(143, 220, 240, 0.45);
   font-family: var(--display);
   font-weight: 700;
   font-size: 100px;
@@ -202,6 +203,7 @@ main {
 .project { max-width: 880px; }
 
 .project h1 {
+  text-shadow: 0 0 12px rgba(143, 220, 240, 0.4);
   font-family: var(--display);
   font-weight: 700;
   letter-spacing: -0.03em;

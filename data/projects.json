@@ -5,7 +5,7 @@
         "kind": "Locating Space, Locating Place",
         "description": "My partner described a photo in a few words: a long river, a dock in the middle, trees in the back, a red canoe on the right, rocks in front. Without seeing the photo, I rebuilt the scene with 2D shapes, using one-point perspective for the dock and blend modes for the light on the water.",
         "url": "projects/a1-locating-space/",
-        "bannerImg": "assets/thumbs/a1-locating-space.jpg?v=12041902"
+        "bannerImg": "assets/thumbs/a1-locating-space.jpg?v=12041906"
     },
     {
         "title": "Hamster in the Sky",
@@ -13,7 +13,7 @@
         "kind": "Face Generator",
         "description": "Inspired by the Korean trend of photographing pets against the sky, a hamster floats in front of a blue sky. It grows and changes color as the mouse moves down, and every key press gives it a new random face between sleepy and surprised.",
         "url": "projects/a2-face-generator/",
-        "bannerImg": "assets/thumbs/a2-face-generator.jpg?v=12041902"
+        "bannerImg": "assets/thumbs/a2-face-generator.jpg?v=12041906"
     },
     {
         "title": "Block Columns",
@@ -21,7 +21,7 @@
         "kind": "Experimental Clock",
         "description": "A clock that shows time as an amount instead of a position. Three columns fill up with patterned blocks, one per hour, minute and second, so you read the time by how full each column is, like a pile, not by digits.",
         "url": "projects/a3-experimental-clock/",
-        "bannerImg": "assets/thumbs/a3-experimental-clock.jpg?v=12041902"
+        "bannerImg": "assets/thumbs/a3-experimental-clock.jpg?v=12041906"
     },
     {
         "title": "Simpsons Fashion Week",
@@ -29,7 +29,7 @@
         "kind": "Exquisite Corpse",
         "description": "I drew myself as a Simpsons character for a Simpsons fashion week, and my partner Maia Curry drew the body of Nemo, a cat who likes to fish. Together, I walk the runway in a borrowed outfit with a tail and a fish, and everyone thinks it is the new collection.",
         "url": "projects/a4-exquisite-corpse/",
-        "bannerImg": "assets/thumbs/a4-exquisite-corpse.jpg?v=12041902"
+        "bannerImg": "assets/thumbs/a4-exquisite-corpse.jpg?v=12041906"
     },
     {
         "title": "Stitched in Motion",
@@ -37,7 +37,7 @@
         "kind": "Optical Illusion",
         "description": "Based on my cross-stitch work (pink for Seoul, blue for New York), a field of random stitches hides the word “서울” that you can only see while it moves. If it stops or you take a screenshot, it turns back into noise, so the message hides from machines but not from people.",
         "url": "projects/a5-optical-illusion/",
-        "bannerImg": "assets/thumbs/a5-optical-illusion.jpg?v=12041902"
+        "bannerImg": "assets/thumbs/a5-optical-illusion.jpg?v=12041906"
     },
     {
         "title": "The Dogs of New York",
